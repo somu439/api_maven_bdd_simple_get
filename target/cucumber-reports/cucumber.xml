@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="2.504" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="GET Product - DummyJSON API" name="Get a single product by ID" time="2.317">
+<system-out><![CDATA[
+Given the base URL is configured with jwt token.............................passed
+When I send a GET request to "/products/1"..................................passed
+Then the response status should be 200......................................passed
+And the response body should contain "title"................................passed
+And the response body field "$.id" should be 1..............................passed
+]]></system-out>
+</testcase>
+</testsuite>
